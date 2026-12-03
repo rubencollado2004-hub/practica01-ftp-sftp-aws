@@ -1,0 +1,10 @@
+# Private keys and local credentials
+*.pem
+*.key
+credentials
+credentials.*
+
+# Temporary downloads and editor files
+*.tmp
+*.swp
+Thumbs.db

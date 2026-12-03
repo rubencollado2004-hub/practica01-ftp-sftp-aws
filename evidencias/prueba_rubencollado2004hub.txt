@@ -1,0 +1,5 @@
+Alumno: Ruben Collado
+Usuario de GitHub: rubencollado2004-hub
+ID de la práctica: rubencollado2004hub
+Fecha y hora de la prueba: PENDIENTE — completar antes de la transferencia real
+IPv4 pública de EC2: PENDIENTE — completar al crear la instancia
